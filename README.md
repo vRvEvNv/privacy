@@ -1,10 +1,10 @@
 <main>
-<h1>ROYAL 2048 Privacy Policy</h1>
+<h1>Number Squish: 2048 Ball Merge Privacy Policy</h1>
 <p class="muted">Effective date: [November 16, 2026]</p>
-<p>ROYAL 2048 is provided by ren wu (“we”, “us”). This policy explains how information is handled when you play the game, use advertising and purchase features, or contact us. For privacy questions, contact <a href="mailto:joygame_support@126.com">joygame_support@126.com</a>.</p>
+<p>Number Squish: 2048 Ball Merge is provided by ren wu (“we”, “us”). This policy explains how information is handled when you play the game, use advertising and purchase features, or contact us. For privacy questions, contact <a href="mailto:joygame_support@126.com">joygame_support@126.com</a>.</p>
 
 <h2>1. Information stored by the game</h2>
-<p>The game stores progress, unfinished games, best scores, gameplay preferences, and a local cache of the Remove Ads purchase status on your device. The current game does not require a separate ROYAL 2048 account. Device or operating-system backups may include local app data according to your device settings.</p>
+<p>The game stores progress, unfinished games, best scores, gameplay preferences, and a local cache of the Remove Ads purchase status on your device. The current game does not require a separate Number Squish account. Device or operating-system backups may include local app data according to your device settings.</p>
 <p>Local gameplay data is not the authoritative record of an Apple purchase. We check purchase entitlements through Apple's StoreKit services.</p>
 
 <h2>2. Purchases</h2>
@@ -35,11 +35,9 @@
 <p>Depending on your location, you may have rights to request access, correction, deletion, restriction, portability, or objection, and to withdraw consent or complain to a relevant supervisory authority. Contact us using the email above for requests concerning information we hold. For information held by Apple or Google, you may also use their privacy controls and request channels. We may need information sufficient to verify a request; please do not send unnecessary personal information.</p>
 
 <h2>9. Children</h2>
-<p>ROYAL 2048 is intended for a general audience and is not specifically directed to children. If you believe a child has provided personal information to us, please contact us so we can review the matter and take appropriate action.</p>
+<p>Number Squish is intended for a general audience and is not specifically directed to children. If you believe a child has provided personal information to us, please contact us so we can review the matter and take appropriate action.</p>
 
 <h2>10. Changes and contact</h2>
 <p>We may update this policy when the game or its services change. The effective date at the top identifies the current policy. We will provide additional notice or request consent when required.</p>
 <p>Developer: ren wu<br>Support and privacy: <a href="mailto:joygame_support@126.com">joygame_support@126.com</a></p>
 </main>
-</body>
-</html>
